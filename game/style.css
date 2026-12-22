@@ -1,0 +1,21 @@
+/* The Lantern Room — page shell. The room itself is drawn on the canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #14100d; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+#stage { text-align: center; }
+#game {
+  width: min(1280px, 100vw);
+  height: auto;
+  display: block;
+  border-radius: 6px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.75), 0 0 0 1px #3a2c1e;
+  cursor: pointer;
+  background: #241a12;
+}
+#hint { color: #b39a72; font-size: 14px; letter-spacing: 0.04em; margin: 10px 0 0; }
